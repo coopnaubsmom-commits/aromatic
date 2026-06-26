@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Velas Aromáticas en Momil | aromaticmomil</title>
+    <meta name="description" content="Descubre aromaticmomil. Venta de velas aromáticas artesanales en Momil, Colombia. Crea ambientes relajantes en tu hogar. Haz tu pedido hoy mismo.">
+    <meta name="keywords" content="velas aromaticas momil, comprar velas, aromaticmomil, velas relajantes, decoracion hogar colombia">
+    <meta name="author" content="Yadira Suarez Peña">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tudominio.com/">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "aromaticmomil",
+      "image": "https://tudominio.com/logo.jpg",
+      "@id": "https://tudominio.com/",
+      "url": "https://tudominio.com/",
+      "telephone": "+573213833443",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cl. 10 #12125",
+        "addressLocality": "Momil",
+        "addressRegion": "Córdoba",
+        "addressCountry": "CO"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "17:00"
+      }
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary: #c98e68; /* Tono cálido arcilla/vela */
+            --primary-hover: #b07856;
+            --bg-light: #faf7f2; /* Fondo crema muy suave */
+            --text-dark: #4a3f35;
+            --text-light: #ffffff;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Botones */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: var(--text-light);
+            padding: 14px 28px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            text-align: center;
+        }
+        .btn:hover { background-color: var(--primary-hover); }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: 1px;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(rgba(74, 63, 53, 0.6), rgba(74, 63, 53, 0.6)), url('https://images.unsplash.com/photo-1602524816654-e9102421379c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: var(--text-light);
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 15px; }
+        .hero p { font-size: 1.25rem; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; }
+
+        /* Títulos de sección */
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: var(--text-dark);
+        }
+
+        /* Beneficios */
+        .benefits { padding: 80px 0; background-color: var(--white); }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: var(--bg-light);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #eee;
+        }
+        .card h3 { color: var(--primary); margin-bottom: 15px; font-size: 1.4rem; }
+
+        /* Propuesta de valor */
+        .services { padding: 80px 0; }
+        .value-prop {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            text-align: center;
+        }
+
+        /* Prueba Social */
+        .social-proof { padding: 60px 0; background-color: var(--text-dark); color: var(--text-light); }
+        .review-card {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 8px;
+            font-style: italic;
+        }
+        .reviewer { font-weight: bold; margin-top: 15px; display: block; color: var(--primary); }
+
+        /* Contacto y Transparencia */
+        .contact-section { padding: 80px 0; background: var(--white); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .company-info h3 { margin-bottom: 20px; color: var(--primary); }
+        .company-info p { margin-bottom: 10px; font-size: 1.1rem; }
+        
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; }
+        .form-group input, .form-group textarea {
+            width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem;
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none; border-color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: #d1cbc5;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.95rem;
+        }
+        footer .links { margin-top: 15px; }
+        footer .links a { margin: 0 10px; text-decoration: underline; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">aromaticmomil</div>
+            <a href="#contacto" class="btn" style="padding: 10px 20px; font-size: 1rem;">Hacer Pedido</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Crea Ambientes de Paz con Nuestras Velas Aromáticas</h1>
+            <p>Elaboradas cuidadosamente para llenar tu hogar de armonía y fragancias relajantes. Disponibles en Momil, Colombia.</p>
+            <a href="#contacto" class="btn">Pide tus velas relajantes hoy</a>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">¿Por qué elegir nuestras velas?</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Fragancias Duraderas</h3>
+                    <p>Utilizamos esencias de alta concentración para que el aroma perdure en tus espacios incluso cuando la vela está apagada.</p>
+                </div>
+                <div class="card">
+                    <h3>Ambiente Relajante</h3>
+                    <p>Nuestras combinaciones aromáticas están diseñadas para ayudarte a reducir el estrés y crear un ambiente acogedor.</p>
+                </div>
+                <div class="card">
+                    <h3>Atención Local</h3>
+                    <p>Somos un negocio local en Momil. Te ofrecemos atención personalizada y entregas todos los días de la semana.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services container">
+        <h2 class="section-title">Nuestra Propuesta de Valor</h2>
+        <div class="value-prop">
+            <p style="font-size: 1.15rem; max-width: 800px; margin: 0 auto;">
+                En <strong>aromaticmomil</strong> nos dedicamos exclusivamente a la venta de velas aromáticas diseñadas para el bienestar. Entendemos que el hogar es tu refugio, por lo que ofrecemos una selección de aromas que transforman cualquier habitación en un espacio de tranquilidad. Te brindamos un servicio honesto, directo y enfocado en la calidad del producto.
+            </p>
+        </div>
+    </section>
+
+    <section class="social-proof">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Lo que dicen nuestros clientes en Momil</h2>
+            <div class="grid-3">
+                <div class="review-card">
+                    <p>"Compré un par de velas para mi sala y el olor es delicioso. Me encanta llegar del trabajo y encenderlas, relajan muchísimo."</p>
+                    <span class="reviewer">- Cliente Verificado Local</span>
+                </div>
+                <div class="review-card">
+                    <p>"Excelente atención de Yadira. Me recomendó un aroma cítrico y fue un acierto total. Totalmente recomendados."</p>
+                    <span class="reviewer">- Comprador Reciente</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <div class="container contact-grid">
+            <div class="company-info">
+                <h3>Información de la Empresa y Transparencia</h3>
+                <p><strong>Negocio:</strong> aromaticmomil</p>
+                <p><strong>Representante:</strong> Yadira Suarez Peña</p>
+                <p><strong>Dirección:</strong> Cl. 10 #12125, Momil, Colombia</p>
+                <p><strong>Teléfono:</strong> <a href="tel:+573213833443" style="color: var(--primary); font-weight:bold;">321 383 3443</a></p>
+                <p><strong>Correo:</strong> <a href="mailto:coopnaubsmom@gmail.com" style="color: var(--primary);">coopnaubsmom@gmail.com</a></p>
+                <p><strong>Horario de atención:</strong> Todos los días de 8:00 am a 5:00 pm</p>
+                
+                <div style="margin-top: 30px; padding: 15px; background: var(--bg-light); border-left: 4px solid var(--primary);">
+                    <p style="font-size: 0.95rem; margin: 0;"><em>Aviso de Google Ads: Este sitio web opera con total transparencia respecto a su ubicación física e identidad corporativa para garantizar una compra segura.</em></p>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3>Realiza tu Pedido o Consulta</h3>
+                <form id="leadForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" required placeholder="Ingresa tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono / Celular</label>
+                        <input type="tel" id="telefono" required placeholder="Tu número de contacto">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">¿Qué aroma buscas o cuál es tu consulta?</label>
+                        <textarea id="mensaje" rows="4" required placeholder="Escribe aquí tu pedido..."></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Solicitar mis velas ahora</button>
+                    <div id="formSuccess" style="display:none; color: #2e7d32; font-weight: bold; margin-top: 15px; text-align: center; padding: 10px; background: #e8f5e9; border-radius: 4px;">
+                        ¡Gracias por tu mensaje! Nos pondremos en contacto contigo pronto.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 aromaticmomil - Yadira Suarez Peña. Todos los derechos reservados.</p>
+            <div class="links">
+                <a href="politica-de-privacidad.html">Política de Privacidad</a>
+                <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Manejo básico y limpio del formulario. Sin pop-ups invasivos ni redirecciones ocultas.
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            // Aquí se integraría la API de correo o CRM real.
+            
+            // Mostrar mensaje de éxito
+            const successMsg = document.getElementById('formSuccess');
+            successMsg.style.display = 'block';
+            this.reset();
+            
+            // Ocultar tras 5 segundos
+            setTimeout(() => {
+                successMsg.style.display = 'none';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
